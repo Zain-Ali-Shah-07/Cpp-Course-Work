@@ -1,4 +1,4 @@
-# C++ Coursework
+# C++ Course Work
 
 C++ programming projects from my college computer science courses, one folder per project. The introductory CS M125 assignments are grouped in one folder.
 
