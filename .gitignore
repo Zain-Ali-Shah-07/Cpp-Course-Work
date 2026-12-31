@@ -1,0 +1,12 @@
+.DS_Store
+.vs/
+.vscode/
+build/
+x64/
+Debug/
+Release/
+packages/
+*.o
+*.obj
+*.exe
+*.out
