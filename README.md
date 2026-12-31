@@ -29,4 +29,4 @@ For `graph-functions/`, copy `graph.txt` to `C:\temp` first. For `sort-compariso
 ## Notes
 
 - The source code is unchanged from my original upload; only file names and folders were tidied.
-- Some files, such as tests, headers and build files, may be starter code supplied by the course. Check the course's sharing rules before making this repository public.
+- Some files, such as tests, headers and build files, may be starter code supplied by the course.
