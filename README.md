@@ -1,6 +1,6 @@
 # C++ Coursework
 
-C++ programming projects from my college computer science courses, one folder per project.
+C++ programming projects from my college computer science courses, one folder per project. The introductory CS M125 assignments are grouped in one folder.
 
 ## Projects
 
@@ -13,6 +13,7 @@ C++ programming projects from my college computer science courses, one folder pe
 | [`heap-sort/`](heap-sort/) | Heap sort with comparison and swap counts, plus slides | Yes |
 | [`sort-comparison/`](sort-comparison/) | Insertion, quick, merge and heap sort with tests | Visual Studio with Google Test |
 | [`graph-functions/`](graph-functions/) | Breadth-first and depth-first graph traversal | Yes, but it reads `C:\temp\graph.txt` |
+| [`cs-m125-fall-2025/`](cs-m125-fall-2025/) | Seven introductory assignments, from comments to classes | Yes |
 
 ## Building
 
